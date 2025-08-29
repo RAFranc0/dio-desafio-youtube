@@ -1,0 +1,211 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+/* ------- Cabeçalho ------- */
+
+#navbar {
+  width: 100dvw;
+  height: 56px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  padding: 0 16px;
+}
+
+.navcol {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#icon-menu {
+  width: 24px;
+  height: 24px;
+}
+
+#img-youtube-logo {
+  width: 90px;
+  height: 20px;
+  margin-left: 15px;
+}
+
+#barra-pesquisa form {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#caixa-busca {
+  width: 404px;
+  height: 40px;
+  border: 1px solid #cccccc;
+}
+
+#botao-busca {
+  width: 57px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8f8f8;
+  border-top: 1px solid #cccccc;
+  border-right: 1px solid #cccccc;
+  border-bottom: 1px solid #cccccc;
+  border-left: none;
+}
+
+#icon-lupa {
+  width: 24px;
+  height: 24px;
+}
+
+#icon-sino,
+#icon-video {
+  width: 24px;
+  height: 24px;
+  margin-right: 20px;
+}
+
+#icon-dio {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+}
+
+/* ------- Conteúdo principal ------- */
+
+#container {
+  display: grid;
+  grid-template-columns: 70% 30%;
+  margin: 5px 5px;
+  justify-content: space-around;
+}
+
+/* ------- Área do vídeo ------- */
+#area-video {
+  display: grid;
+  grid-auto-rows: auto;
+}
+
+.videorow {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  padding: 0 20px;
+  margin-bottom: 25px;
+}
+
+#video-youtube {
+  width: 90%;
+  height: 400px;
+  margin: 0 auto;
+}
+
+.titulo-video {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.video-menu-canal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.video-menu-canal img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+}
+
+.resumo-canal{
+    width: 125px;
+    padding-left: 5px;
+    font-size: 14px;
+}
+
+.like-options {
+  width: 180px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-left: 15px;
+}
+
+.like,
+.dislike,
+.share-option,
+.download-option {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.like img,
+.dislike img,
+.share-option img,
+.download-option img {
+  width: 24px;
+  height: 24px;
+}
+
+.share-option,
+.download-option,
+.botao-inscreva {
+  margin-left: 15px;
+}
+
+#descricao-video {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+  text-align: justify;
+
+}
+
+.separador {
+    margin: 10px 0;
+}
+
+#descricao-video p, #descricao-video ul li {
+    font-size: 14px;
+}
+
+#descricao-video ul {
+    margin-top: 10px;
+    margin-left: 15px;
+    margin-bottom: 10px;
+}
+
+#descricao-video ul li {
+    margin-left: 8px;
+    margin-top: 5px;
+}
+
+
+
+/* ------- Área de sugestões ------- */
+
+#lateral-sugestoes {
+  max-height: 480px;
+  display: grid;
+  grid-auto-rows: auto;
+  overflow-y: scroll;
+  justify-content: center;
+  align-items: center;
+}
+
+.sugestaorow {
+    margin-top: 2p4;
+}
+
+.sugestaorow img{
+    width: 300px;
+}
